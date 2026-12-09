@@ -1,3 +1,10 @@
+## [0.1.29](https://github.com/timoa/workflow-metrics/compare/v0.1.28...v0.1.29) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** patch minimatch, ws, cross-spawn advisories via override floors ([#105](https://github.com/timoa/workflow-metrics/issues/105)) ([b4929e2](https://github.com/timoa/workflow-metrics/commit/b4929e228e9dbefaed2bb93ce6cabaeb8574b951))
+
 ## [0.1.28](https://github.com/timoa/workflow-metrics/compare/v0.1.27...v0.1.28) (2026-11-27)
 
 
